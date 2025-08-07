@@ -16,11 +16,12 @@ const SearchForm = ({ onSearch }) => {
 
   return (
     <header className="header">
+      <h1 className="app-title">🎬 CineSearch</h1>
       <form onSubmit={handleSubmit}>
         <input
           type="text"
           className="search"
-          placeholder="Search"
+          placeholder="Search movies..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
         />

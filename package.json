@@ -1,7 +1,7 @@
 {
-  "name": "movie-app-react",
+  "name": "cinesearch-movie-app",
   "version": "1.0.0",
-  "description": "A React movie search application using TMDB API",
+  "description": "CineSearch - A modern movie discovery and search application using TMDB API",
   "main": "index.js",
   "scripts": {
     "start": "react-scripts start",
