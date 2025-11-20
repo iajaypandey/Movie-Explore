@@ -7,8 +7,7 @@ It allows users to explore trending movies, search for any title, and browse cle
 
 ## 📸 Screenshot
 
-![CineSearch Screenshot](../MovieExplore/public/screenshot.png)  
-*(Add your screenshot inside the project root and name it `screenshot.png`)*
+![CineSearch Screenshot](./src/assets/screenshot.png)  
 
 ---
 
@@ -27,7 +26,7 @@ It allows users to explore trending movies, search for any title, and browse cle
 
 - **React.js**  
 - **TMDb API**  
-- **CSS / Tailwind / Custom Styling** (Choose based on your project)  
+- **CSS**  
 - **Axios / Fetch API**
 
 ---
